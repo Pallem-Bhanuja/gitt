@@ -19,7 +19,7 @@ public class WelcomeControlller {
     private Environment env;
 
     @GetMapping("/welcome")
-    public String getWelcomeMsg() {
+    public String getWelcomeMs() {
         String port = env.getProperty("server.port");
 
         String msg = "Welcome To Ashok.!! (" + port + ")";
