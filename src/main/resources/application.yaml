@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: 24-Welcome-API
+  boot:
+    admin:
+      client:
+        url: http://localhost:8907/
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: '*'
