@@ -5,6 +5,8 @@ import org.springframework.core.env.Environment;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RestController;
 
+import java.sql.SQLOutput;
+
 @RestController
 public class WelcomeControlller {
 //
@@ -19,7 +21,8 @@ public class WelcomeControlller {
     @GetMapping("/welcome")
     public String getWelcomeMsg() {
         String port = env.getProperty("server.port");
-        String msg = "Welcome To Ashok IT..!! (" + port + ")";
+
+        String msg = "Welcome To Ashok.!! (" + port + ")";
         return msg;
     }
 
